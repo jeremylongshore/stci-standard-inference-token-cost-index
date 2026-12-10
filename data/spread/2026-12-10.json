@@ -1,0 +1,4087 @@
+{
+  "date": "2026-12-10",
+  "methodology_version": "2.1.0",
+  "blend": {
+    "output_ratio": 3.0
+  },
+  "rule_id": "3f9c32e1160f0b78bd6ea54dc19edee687e95973e5d16aaa76af463794293b14",
+  "endpoint_snapshot_sha256": "a8f3bd110a52f48f374463fa28625f8d26595bdbcb13117a653f3e7a9e3646ff",
+  "source": "OpenRouter /api/v1/models/{id}/endpoints",
+  "summary": {
+    "models_measured": 54,
+    "fetch_errors": 0,
+    "median_max_min_ratio": 2.8,
+    "median_p75_p25_ratio": 1.42,
+    "widest": {
+      "model_id": "z-ai/glm-5.3-flash",
+      "max_min_ratio": 16.16,
+      "endpoints": 44
+    },
+    "most_endpoints": {
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "endpoints": 60,
+      "providers": 43,
+      "max_min_ratio": 12.58
+    }
+  },
+  "models": [
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "snapshot": "dated",
+      "endpoints": 60,
+      "providers": 43,
+      "min_blended": 0.155,
+      "p25_blended": 0.3733,
+      "median_blended": 0.573,
+      "p75_blended": 0.975,
+      "max_blended": 1.95,
+      "max_min_ratio": 12.58,
+      "p75_p25_ratio": 2.61,
+      "quantization_mix": {
+        "fp4": 8,
+        "fp8": 23,
+        "mxfp4": 2,
+        "undisclosed": 27
+      },
+      "precision_disclosure": {
+        "disclosed": 33,
+        "undisclosed": 27
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 8,
+          "min": 0.155,
+          "p25": 0.1878,
+          "median": 0.2525,
+          "p75": 0.3713,
+          "max": 0.975,
+          "p75_p25_ratio": 1.98
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 22,
+          "min": 0.196,
+          "p25": 0.3412,
+          "median": 0.4963,
+          "p75": 0.8856,
+          "max": 1.95,
+          "p75_p25_ratio": 2.6
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 27,
+          "min": 0.2437,
+          "p25": 0.5025,
+          "median": 0.7312,
+          "p75": 0.975,
+          "max": 1.95,
+          "p75_p25_ratio": 1.94
+        }
+      ],
+      "cheapest": {
+        "provider": "Sail Research",
+        "quantization": "fp4",
+        "blended": 0.155
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5.3",
+      "snapshot": "undated",
+      "endpoints": 50,
+      "providers": 33,
+      "min_blended": 0.9125,
+      "p25_blended": 1.825,
+      "median_blended": 3.0088,
+      "p75_blended": 3.65,
+      "max_blended": 5.475,
+      "max_min_ratio": 6.0,
+      "p75_p25_ratio": 2.0,
+      "quantization_mix": {
+        "fp4": 19,
+        "fp8": 7,
+        "nvfp4": 6,
+        "undisclosed": 18
+      },
+      "precision_disclosure": {
+        "disclosed": 32,
+        "undisclosed": 18
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 18,
+          "min": 1.0074,
+          "p25": 1.4813,
+          "median": 2.1078,
+          "p75": 3.5744,
+          "max": 5.475,
+          "p75_p25_ratio": 2.41
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 7,
+          "min": 1.6,
+          "p25": 2.2313,
+          "median": 3.4125,
+          "p75": 4.5625,
+          "max": 5.475,
+          "p75_p25_ratio": 2.04
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 6,
+          "min": 1.425,
+          "p25": 2.5156,
+          "median": 3.2,
+          "p75": 3.9237,
+          "max": 5.475,
+          "p75_p25_ratio": 1.56
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 17,
+          "min": 0.9125,
+          "p25": 2.3725,
+          "median": 3.285,
+          "p75": 3.65,
+          "max": 5.475,
+          "p75_p25_ratio": 1.54
+        }
+      ],
+      "cheapest": {
+        "provider": "Fireworks",
+        "quantization": "undisclosed",
+        "blended": 0.9125
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5.3-flash",
+      "snapshot": "undated",
+      "endpoints": 44,
+      "providers": 33,
+      "min_blended": 0.0677,
+      "p25_blended": 0.2987,
+      "median_blended": 0.4125,
+      "p75_blended": 0.4125,
+      "max_blended": 1.0938,
+      "max_min_ratio": 16.16,
+      "p75_p25_ratio": 1.38,
+      "quantization_mix": {
+        "fp4": 15,
+        "fp8": 8,
+        "nvfp4": 7,
+        "undisclosed": 14
+      },
+      "precision_disclosure": {
+        "disclosed": 30,
+        "undisclosed": 14
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "<=32k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 12,
+          "min": 0.0677,
+          "p25": 0.2987,
+          "median": 0.4125,
+          "p75": 0.4375,
+          "max": 0.5156,
+          "p75_p25_ratio": 1.46
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 8,
+          "min": 0.325,
+          "p25": 0.4081,
+          "median": 0.4125,
+          "p75": 0.4125,
+          "max": 0.4125,
+          "p75_p25_ratio": 1.01
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 7,
+          "min": 0.1485,
+          "p25": 0.1936,
+          "median": 0.2812,
+          "p75": 0.3962,
+          "max": 1.075,
+          "p75_p25_ratio": 2.05
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 14,
+          "min": 0.1031,
+          "p25": 0.3094,
+          "median": 0.3712,
+          "p75": 0.4125,
+          "max": 0.6188,
+          "p75_p25_ratio": 1.33
+        }
+      ],
+      "cheapest": {
+        "provider": "Relace",
+        "quantization": "fp4",
+        "blended": 0.0677
+      }
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "snapshot": "undated",
+      "endpoints": 37,
+      "providers": 25,
+      "min_blended": 4.0,
+      "p25_blended": 7.2,
+      "median_blended": 8.0,
+      "p75_blended": 9.1125,
+      "max_blended": 18.4,
+      "max_min_ratio": 4.6,
+      "p75_p25_ratio": 1.27,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp4": 6,
+        "fp8": 2,
+        "mxfp4": 15,
+        "undisclosed": 13
+      },
+      "precision_disclosure": {
+        "disclosed": 24,
+        "undisclosed": 13
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 6,
+          "min": 6.1743,
+          "p25": 7.3125,
+          "median": 7.625,
+          "p75": 7.9844,
+          "max": 8.0,
+          "p75_p25_ratio": 1.09
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 13,
+          "min": 5.6,
+          "p25": 7.2,
+          "median": 8.0,
+          "p75": 10.8,
+          "max": 16.0,
+          "p75_p25_ratio": 1.5
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 13,
+          "min": 4.0,
+          "p25": 7.6175,
+          "median": 8.0,
+          "p75": 10.0,
+          "max": 18.4,
+          "p75_p25_ratio": 1.31
+        }
+      ],
+      "cheapest": {
+        "provider": "Fireworks",
+        "quantization": "undisclosed",
+        "blended": 4.0
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "snapshot": "undated",
+      "endpoints": 34,
+      "providers": 23,
+      "min_blended": 0.1618,
+      "p25_blended": 0.4787,
+      "median_blended": 0.7206,
+      "p75_blended": 0.975,
+      "max_blended": 1.945,
+      "max_min_ratio": 12.02,
+      "p75_p25_ratio": 2.04,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 16,
+        "mxfp4": 2,
+        "undisclosed": 15
+      },
+      "precision_disclosure": {
+        "disclosed": 19,
+        "undisclosed": 15
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 15,
+          "min": 0.1618,
+          "p25": 0.4754,
+          "median": 0.5437,
+          "p75": 0.975,
+          "max": 1.945,
+          "p75_p25_ratio": 2.05
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 15,
+          "min": 0.39,
+          "p25": 0.58,
+          "median": 0.975,
+          "p75": 0.975,
+          "max": 1.4625,
+          "p75_p25_ratio": 1.68
+        }
+      ],
+      "cheapest": {
+        "provider": "Baidu",
+        "quantization": "fp8",
+        "blended": 0.1618
+      }
+    },
+    {
+      "model_id": "moonshotai/kimi-k3",
+      "snapshot": "undated",
+      "endpoints": 29,
+      "providers": 19,
+      "min_blended": 6.0,
+      "p25_blended": 11.75,
+      "median_blended": 12.0,
+      "p75_blended": 12.5213,
+      "max_blended": 18.0,
+      "max_min_ratio": 3.0,
+      "p75_p25_ratio": 1.07,
+      "quantization_mix": {
+        "fp4": 10,
+        "fp8": 1,
+        "mxfp4": 6,
+        "undisclosed": 12
+      },
+      "precision_disclosure": {
+        "disclosed": 17,
+        "undisclosed": 12
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 9,
+          "min": 9.2534,
+          "p25": 12.0,
+          "median": 12.08,
+          "p75": 12.5213,
+          "max": 13.9675,
+          "p75_p25_ratio": 1.04
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 6,
+          "min": 7.269,
+          "p25": 8.5406,
+          "median": 11.6865,
+          "p75": 11.9932,
+          "max": 12.0382,
+          "p75_p25_ratio": 1.4
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 11,
+          "min": 6.0,
+          "p25": 11.875,
+          "median": 12.0,
+          "p75": 13.5,
+          "max": 18.0,
+          "p75_p25_ratio": 1.14
+        }
+      ],
+      "cheapest": {
+        "provider": "Fireworks",
+        "quantization": "undisclosed",
+        "blended": 6.0
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.8-27b",
+      "snapshot": "undated",
+      "endpoints": 24,
+      "providers": 22,
+      "min_blended": 0.8312,
+      "p25_blended": 1.3175,
+      "median_blended": 1.505,
+      "p75_blended": 1.8059,
+      "max_blended": 2.5125,
+      "max_min_ratio": 3.02,
+      "p75_p25_ratio": 1.37,
+      "quantization_mix": {
+        "fp16": 1,
+        "fp4": 3,
+        "fp8": 15,
+        "undisclosed": 5
+      },
+      "precision_disclosure": {
+        "disclosed": 19,
+        "undisclosed": 5
+      },
+      "cells": [
+        {
+          "precision": "fp16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 15,
+          "min": 1.0225,
+          "p25": 1.2717,
+          "median": 1.485,
+          "p75": 1.6466,
+          "max": 2.5125,
+          "p75_p25_ratio": 1.29
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 1.525,
+          "p25": 1.63,
+          "median": 1.735,
+          "p75": 2.1237,
+          "max": 2.5125,
+          "p75_p25_ratio": 1.3
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "StreamLake",
+        "quantization": "undisclosed",
+        "blended": 0.8312
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5.2",
+      "snapshot": "undated",
+      "endpoints": 24,
+      "providers": 16,
+      "min_blended": 0.4928,
+      "p25_blended": 1.9257,
+      "median_blended": 3.285,
+      "p75_blended": 3.65,
+      "max_blended": 6.0475,
+      "max_min_ratio": 12.27,
+      "p75_p25_ratio": 1.9,
+      "quantization_mix": {
+        "fp4": 9,
+        "fp8": 11,
+        "undisclosed": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 20,
+        "undisclosed": 4
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 8,
+          "min": 1.1925,
+          "p25": 1.8421,
+          "median": 2.103,
+          "p75": 3.8254,
+          "max": 6.0475,
+          "p75_p25_ratio": 2.08
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 11,
+          "min": 0.4928,
+          "p25": 2.1079,
+          "median": 3.65,
+          "p75": 4.5625,
+          "max": 6.0225,
+          "p75_p25_ratio": 2.16
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 1.825,
+          "p25": 2.7375,
+          "median": 3.65,
+          "p75": 3.65,
+          "max": 3.65,
+          "p75_p25_ratio": 1.33
+        }
+      ],
+      "cheapest": {
+        "provider": "Baidu",
+        "quantization": "fp8",
+        "blended": 0.4928
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "snapshot": "dated",
+      "endpoints": 22,
+      "providers": 16,
+      "min_blended": 0.12,
+      "p25_blended": 0.2161,
+      "median_blended": 0.2313,
+      "p75_blended": 0.3131,
+      "max_blended": 1.1,
+      "max_min_ratio": 9.17,
+      "p75_p25_ratio": 1.45,
+      "quantization_mix": {
+        "fp32": 1,
+        "fp4": 4,
+        "fp8": 11,
+        "nvfp4": 2,
+        "undisclosed": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 18,
+        "undisclosed": 4
+      },
+      "cells": [
+        {
+          "precision": "fp32",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 4,
+          "min": 0.245,
+          "p25": 0.2581,
+          "median": 0.2625,
+          "p75": 0.2978,
+          "max": 0.4038,
+          "p75_p25_ratio": 1.15
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 10,
+          "min": 0.12,
+          "p25": 0.1963,
+          "median": 0.2263,
+          "p75": 0.3088,
+          "max": 1.1,
+          "p75_p25_ratio": 1.57
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 4,
+          "min": 0.2082,
+          "p25": 0.2227,
+          "median": 0.5537,
+          "p75": 0.8937,
+          "max": 0.935,
+          "p75_p25_ratio": 4.01
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.12
+      }
+    },
+    {
+      "model_id": "openai/gpt-oss-120b",
+      "snapshot": "undated",
+      "endpoints": 20,
+      "providers": 17,
+      "min_blended": 0.12,
+      "p25_blended": 0.1988,
+      "median_blended": 0.4437,
+      "p75_blended": 0.5744,
+      "max_blended": 0.7475,
+      "max_min_ratio": 6.23,
+      "p75_p25_ratio": 2.89,
+      "quantization_mix": {
+        "bf16": 2,
+        "fp16": 1,
+        "fp4": 9,
+        "fp8": 1,
+        "undisclosed": 7
+      },
+      "precision_disclosure": {
+        "disclosed": 13,
+        "undisclosed": 7
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 9,
+          "min": 0.12,
+          "p25": 0.1477,
+          "median": 0.4,
+          "p75": 0.4875,
+          "max": 0.6,
+          "p75_p25_ratio": 3.3
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 5,
+          "min": 0.4875,
+          "p25": 0.4875,
+          "median": 0.57,
+          "p75": 0.615,
+          "max": 0.7475,
+          "p75_p25_ratio": 1.26
+        }
+      ],
+      "cheapest": {
+        "provider": "Near AI",
+        "quantization": "fp4",
+        "blended": 0.12
+      }
+    },
+    {
+      "model_id": "google/gemma-4-31b-it",
+      "snapshot": "undated",
+      "endpoints": 19,
+      "providers": 16,
+      "min_blended": 0.16,
+      "p25_blended": 0.28,
+      "median_blended": 0.3013,
+      "p75_blended": 0.3438,
+      "max_blended": 0.9575,
+      "max_min_ratio": 5.98,
+      "p75_p25_ratio": 1.23,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp4": 6,
+        "fp8": 7,
+        "undisclosed": 5
+      },
+      "precision_disclosure": {
+        "disclosed": 14,
+        "undisclosed": 5
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 0.28,
+          "p25": 0.2847,
+          "median": 0.2863,
+          "p75": 0.3187,
+          "max": 0.4163,
+          "p75_p25_ratio": 1.12
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 5,
+          "min": 0.285,
+          "p25": 0.3013,
+          "median": 0.3375,
+          "p75": 0.35,
+          "max": 0.9375,
+          "p75_p25_ratio": 1.16
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 0.28,
+          "p25": 0.3075,
+          "median": 0.335,
+          "p75": 0.335,
+          "max": 0.335,
+          "p75_p25_ratio": 1.09
+        }
+      ],
+      "cheapest": {
+        "provider": "Modal",
+        "quantization": "undisclosed",
+        "blended": 0.16
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "snapshot": "dated",
+      "endpoints": 18,
+      "providers": 13,
+      "min_blended": 0.3597,
+      "p25_blended": 2.9281,
+      "median_blended": 3.3,
+      "p75_blended": 3.3243,
+      "max_blended": 4.95,
+      "max_min_ratio": 13.76,
+      "p75_p25_ratio": 1.14,
+      "quantization_mix": {
+        "fp4": 2,
+        "fp8": 10,
+        "mxfp4": 2,
+        "undisclosed": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 14,
+        "undisclosed": 4
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 10,
+          "min": 0.3597,
+          "p25": 2.3938,
+          "median": 3.2988,
+          "p75": 3.3,
+          "max": 4.95,
+          "p75_p25_ratio": 1.38
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 4,
+          "min": 2.805,
+          "p25": 3.1763,
+          "median": 3.3,
+          "p75": 3.3,
+          "max": 3.3,
+          "p75_p25_ratio": 1.04
+        }
+      ],
+      "cheapest": {
+        "provider": "Baidu",
+        "quantization": "fp8",
+        "blended": 0.3597
+      }
+    },
+    {
+      "model_id": "amazon/ergo-1.0",
+      "snapshot": "undated",
+      "endpoints": 15,
+      "providers": 13,
+      "min_blended": 1.98,
+      "p25_blended": 2.25,
+      "median_blended": 2.5,
+      "p75_blended": 2.5,
+      "max_blended": 2.75,
+      "max_min_ratio": 1.39,
+      "p75_p25_ratio": 1.11,
+      "quantization_mix": {
+        "fp4": 3,
+        "mxfp4": 9,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 12,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 2.25,
+          "p25": 2.375,
+          "median": 2.5,
+          "p75": 2.5,
+          "max": 2.5,
+          "p75_p25_ratio": 1.05
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "mxfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 8,
+          "min": 1.98,
+          "p25": 2.2063,
+          "median": 2.375,
+          "p75": 2.5,
+          "max": 2.5,
+          "p75_p25_ratio": 1.13
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 2.5,
+          "p25": 2.5,
+          "median": 2.5,
+          "p75": 2.625,
+          "max": 2.75,
+          "p75_p25_ratio": 1.05
+        }
+      ],
+      "cheapest": {
+        "provider": "Chutes",
+        "quantization": "mxfp4",
+        "blended": 1.98
+      }
+    },
+    {
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "snapshot": "undated",
+      "endpoints": 14,
+      "providers": 13,
+      "min_blended": 0.1301,
+      "p25_blended": 0.2179,
+      "median_blended": 0.25,
+      "p75_blended": 0.3231,
+      "max_blended": 0.59,
+      "max_min_ratio": 4.54,
+      "p75_p25_ratio": 1.48,
+      "quantization_mix": {
+        "bf16": 4,
+        "fp4": 3,
+        "fp8": 3,
+        "int4": 1,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 11,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 0.225,
+          "p25": 0.2375,
+          "median": 0.25,
+          "p75": 0.3687,
+          "max": 0.4875,
+          "p75_p25_ratio": 1.55
+        }
+      ],
+      "cheapest": {
+        "provider": "Chutes",
+        "quantization": "fp4",
+        "blended": 0.1301
+      }
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "snapshot": "undated",
+      "endpoints": 13,
+      "providers": 12,
+      "min_blended": 0.4266,
+      "p25_blended": 0.47,
+      "median_blended": 0.4875,
+      "p75_blended": 0.4875,
+      "max_blended": 0.4875,
+      "max_min_ratio": 1.14,
+      "p75_p25_ratio": 1.04,
+      "quantization_mix": {
+        "fp4": 4,
+        "fp8": 1,
+        "nvfp4": 2,
+        "undisclosed": 6
+      },
+      "precision_disclosure": {
+        "disclosed": 7,
+        "undisclosed": 6
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 4,
+          "min": 0.4388,
+          "p25": 0.4753,
+          "median": 0.4875,
+          "p75": 0.4875,
+          "max": 0.4875,
+          "p75_p25_ratio": 1.03
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 6,
+          "min": 0.4266,
+          "p25": 0.4875,
+          "median": 0.4875,
+          "p75": 0.4875,
+          "max": 0.4875,
+          "p75_p25_ratio": 1.0
+        }
+      ],
+      "cheapest": {
+        "provider": "Venice",
+        "quantization": "undisclosed",
+        "blended": 0.4266
+      }
+    },
+    {
+      "model_id": "qwen/qwen4-35b-a3b",
+      "snapshot": "undated",
+      "endpoints": 12,
+      "providers": 10,
+      "min_blended": 0.114,
+      "p25_blended": 0.2331,
+      "median_blended": 0.285,
+      "p75_blended": 0.285,
+      "max_blended": 0.57,
+      "max_min_ratio": 5.0,
+      "p75_p25_ratio": 1.22,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp4": 2,
+        "fp8": 7,
+        "int4": 1,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 11,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 5,
+          "min": 0.1425,
+          "p25": 0.285,
+          "median": 0.285,
+          "p75": 0.285,
+          "max": 0.57,
+          "p75_p25_ratio": 1.0
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "int4",
+        "blended": 0.114
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-flash",
+      "snapshot": "undated",
+      "endpoints": 11,
+      "providers": 9,
+      "min_blended": 0.1223,
+      "p25_blended": 0.1242,
+      "median_blended": 0.205,
+      "p75_blended": 0.2438,
+      "max_blended": 0.4725,
+      "max_min_ratio": 3.86,
+      "p75_p25_ratio": 1.96,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 9,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 10,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 8,
+          "min": 0.1223,
+          "p25": 0.1225,
+          "median": 0.1417,
+          "p75": 0.2378,
+          "max": 0.245,
+          "p75_p25_ratio": 1.94
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Baidu",
+        "quantization": "fp8",
+        "blended": 0.1223
+      }
+    },
+    {
+      "model_id": "openai/gpt-oss-20b",
+      "snapshot": "undated",
+      "endpoints": 11,
+      "providers": 9,
+      "min_blended": 0.068,
+      "p25_blended": 0.0975,
+      "median_blended": 0.12,
+      "p75_blended": 0.2519,
+      "max_blended": 0.3125,
+      "max_min_ratio": 4.6,
+      "p75_p25_ratio": 2.58,
+      "quantization_mix": {
+        "bf16": 2,
+        "fp4": 5,
+        "fp8": 1,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 8,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 5,
+          "min": 0.068,
+          "p25": 0.072,
+          "median": 0.105,
+          "p75": 0.12,
+          "max": 0.2613,
+          "p75_p25_ratio": 1.67
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 3,
+          "min": 0.2425,
+          "p25": 0.2625,
+          "median": 0.2825,
+          "p75": 0.2975,
+          "max": 0.3125,
+          "p75_p25_ratio": 1.13
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "fp4",
+        "blended": 0.068
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "snapshot": "undated",
+      "endpoints": 11,
+      "providers": 7,
+      "min_blended": 0.3525,
+      "p25_blended": 0.6375,
+      "median_blended": 0.7,
+      "p75_blended": 0.9219,
+      "max_blended": 1.41,
+      "max_min_ratio": 4.0,
+      "p75_p25_ratio": 1.45,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 10
+      },
+      "precision_disclosure": {
+        "disclosed": 11,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 8,
+          "min": 0.3525,
+          "p25": 0.6613,
+          "median": 0.7025,
+          "p75": 0.8297,
+          "max": 1.41,
+          "p75_p25_ratio": 1.25
+        }
+      ],
+      "cheapest": {
+        "provider": "PrimeIntellect",
+        "quantization": "fp8",
+        "blended": 0.3525
+      }
+    },
+    {
+      "model_id": "moonshotai/kimi-k2.6",
+      "snapshot": "undated",
+      "endpoints": 10,
+      "providers": 8,
+      "min_blended": 1.9425,
+      "p25_blended": 2.7256,
+      "median_blended": 2.8062,
+      "p75_blended": 3.1312,
+      "max_blended": 4.2188,
+      "max_min_ratio": 2.17,
+      "p75_p25_ratio": 1.15,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp4": 4,
+        "fp8": 1,
+        "int4": 2,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 8,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 2.72,
+          "p25": 2.7663,
+          "median": 2.8125,
+          "p75": 3.5156,
+          "max": 4.2188,
+          "p75_p25_ratio": 1.27
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DigitalOcean",
+        "quantization": "undisclosed",
+        "blended": 1.9425
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-3.5-super-vl",
+      "snapshot": "undated",
+      "endpoints": 10,
+      "providers": 10,
+      "min_blended": 0.2775,
+      "p25_blended": 0.3787,
+      "median_blended": 0.4125,
+      "p75_blended": 0.4219,
+      "max_blended": 1.6175,
+      "max_min_ratio": 5.83,
+      "p75_p25_ratio": 1.11,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp4": 3,
+        "nvfp4": 4,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 8,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "nvfp4",
+        "blended": 0.2775
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-9b",
+      "snapshot": "undated",
+      "endpoints": 10,
+      "providers": 6,
+      "min_blended": 0.0575,
+      "p25_blended": 0.1113,
+      "median_blended": 0.1375,
+      "p75_blended": 0.2109,
+      "max_blended": 0.23,
+      "max_min_ratio": 4.0,
+      "p75_p25_ratio": 1.9,
+      "quantization_mix": {
+        "bf16": 7,
+        "fp4": 1,
+        "fp8": 1,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 9,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 3,
+          "min": 0.0575,
+          "p25": 0.135,
+          "median": 0.2125,
+          "p75": 0.2213,
+          "max": 0.23,
+          "p75_p25_ratio": 1.64
+        },
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 0.11,
+          "p25": 0.1137,
+          "median": 0.1262,
+          "p75": 0.1547,
+          "max": 0.2062,
+          "p75_p25_ratio": 1.36
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "PrimeIntellect",
+        "quantization": "bf16",
+        "blended": 0.0575
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "snapshot": "undated",
+      "endpoints": 9,
+      "providers": 6,
+      "min_blended": 0.7749,
+      "p25_blended": 1.5,
+      "median_blended": 2.275,
+      "p75_blended": 2.73,
+      "max_blended": 3.4125,
+      "max_min_ratio": 4.4,
+      "p75_p25_ratio": 1.82,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 7,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 8,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 7,
+          "min": 0.7749,
+          "p25": 1.66,
+          "median": 2.275,
+          "p75": 2.604,
+          "max": 3.4125,
+          "p75_p25_ratio": 1.57
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Baidu",
+        "quantization": "fp8",
+        "blended": 0.7749
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-small",
+      "snapshot": "undated",
+      "endpoints": 9,
+      "providers": 7,
+      "min_blended": 0.2062,
+      "p25_blended": 0.4125,
+      "median_blended": 0.825,
+      "p75_blended": 0.825,
+      "max_blended": 0.825,
+      "max_min_ratio": 4.0,
+      "p75_p25_ratio": 2.0,
+      "quantization_mix": {
+        "fp4": 5,
+        "nvfp4": 1,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 6,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 5,
+          "min": 0.2062,
+          "p25": 0.4125,
+          "median": 0.7837,
+          "p75": 0.825,
+          "max": 0.825,
+          "p75_p25_ratio": 2.0
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 0.4125,
+          "p25": 0.6187,
+          "median": 0.825,
+          "p75": 0.825,
+          "max": 0.825,
+          "p75_p25_ratio": 1.33
+        }
+      ],
+      "cheapest": {
+        "provider": "PrimeIntellect",
+        "quantization": "fp4",
+        "blended": 0.2062
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5.4",
+      "snapshot": "undated",
+      "endpoints": 9,
+      "providers": 9,
+      "min_blended": 3.3,
+      "p25_blended": 3.65,
+      "median_blended": 3.65,
+      "p75_blended": 3.65,
+      "max_blended": 3.65,
+      "max_min_ratio": 1.11,
+      "p75_p25_ratio": 1.0,
+      "quantization_mix": {
+        "fp8": 3,
+        "undisclosed": 6
+      },
+      "precision_disclosure": {
+        "disclosed": 3,
+        "undisclosed": 6
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 3.65,
+          "p25": 3.65,
+          "median": 3.65,
+          "p75": 3.65,
+          "max": 3.65,
+          "p75_p25_ratio": 1.0
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 6,
+          "min": 3.3,
+          "p25": 3.65,
+          "median": 3.65,
+          "p75": 3.65,
+          "max": 3.65,
+          "p75_p25_ratio": 1.0
+        }
+      ],
+      "cheapest": {
+        "provider": "PrimeIntellect",
+        "quantization": "undisclosed",
+        "blended": 3.3
+      }
+    },
+    {
+      "model_id": "thinkingmachines/inkling-2-mini",
+      "snapshot": "undated",
+      "endpoints": 8,
+      "providers": 6,
+      "min_blended": 0.0784,
+      "p25_blended": 0.1115,
+      "median_blended": 0.2194,
+      "p75_blended": 0.2701,
+      "max_blended": 0.4875,
+      "max_min_ratio": 6.22,
+      "p75_p25_ratio": 2.42,
+      "quantization_mix": {
+        "fp4": 6,
+        "nvfp4": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 8,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 5,
+          "min": 0.1219,
+          "p25": 0.195,
+          "median": 0.2437,
+          "p75": 0.2437,
+          "max": 0.4875,
+          "p75_p25_ratio": 1.25
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Chutes",
+        "quantization": "fp4",
+        "blended": 0.0784
+      }
+    },
+    {
+      "model_id": "meta-llama/llama-3.3-70b-instruct",
+      "snapshot": "undated",
+      "endpoints": 7,
+      "providers": 7,
+      "min_blended": 0.265,
+      "p25_blended": 0.435,
+      "median_blended": 0.71,
+      "p75_blended": 0.73,
+      "max_blended": 1.763,
+      "max_min_ratio": 6.65,
+      "p75_p25_ratio": 1.68,
+      "quantization_mix": {
+        "fp16": 1,
+        "fp8": 4,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "<=32k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.265
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "snapshot": "undated",
+      "endpoints": 7,
+      "providers": 4,
+      "min_blended": 0.975,
+      "p25_blended": 1.4912,
+      "median_blended": 1.775,
+      "p75_blended": 1.95,
+      "max_blended": 2.6625,
+      "max_min_ratio": 2.73,
+      "p75_p25_ratio": 1.31,
+      "quantization_mix": {
+        "fp4": 4,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 1.42,
+          "p25": 1.6863,
+          "median": 1.8625,
+          "p75": 2.1281,
+          "max": 2.6625,
+          "p75_p25_ratio": 1.26
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 0.975,
+          "p25": 1.2687,
+          "median": 1.5625,
+          "p75": 1.7562,
+          "max": 1.95,
+          "p75_p25_ratio": 1.38
+        }
+      ],
+      "cheapest": {
+        "provider": "Fireworks",
+        "quantization": "undisclosed",
+        "blended": 0.975
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.6-27b",
+      "snapshot": "undated",
+      "endpoints": 7,
+      "providers": 5,
+      "min_blended": 1.8848,
+      "p25_blended": 2.0608,
+      "median_blended": 2.475,
+      "p75_blended": 2.4962,
+      "max_blended": 3.72,
+      "max_min_ratio": 1.97,
+      "p75_p25_ratio": 1.21,
+      "quantization_mix": {
+        "fp8": 5,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 5,
+          "min": 1.8848,
+          "p25": 1.984,
+          "median": 2.475,
+          "p75": 2.48,
+          "max": 3.72,
+          "p75_p25_ratio": 1.25
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Chutes",
+        "quantization": "fp8",
+        "blended": 1.8848
+      }
+    },
+    {
+      "model_id": "minimax/minimax-m3",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 4,
+      "min_blended": 0.716,
+      "p25_blended": 0.8069,
+      "median_blended": 0.935,
+      "p75_blended": 0.975,
+      "max_blended": 1.4625,
+      "max_min_ratio": 2.04,
+      "p75_p25_ratio": 1.21,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 4,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.716
+      }
+    },
+    {
+      "model_id": "moonshotai/kimi-k2.7-code",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 5,
+      "min_blended": 2.4,
+      "p25_blended": 2.8531,
+      "median_blended": 3.1511,
+      "p75_blended": 3.2375,
+      "max_blended": 6.475,
+      "max_min_ratio": 2.7,
+      "p75_p25_ratio": 1.13,
+      "quantization_mix": {
+        "fp8": 2,
+        "int4": 2,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "CoreWeave",
+        "quantization": "int4",
+        "blended": 2.4
+      }
+    },
+    {
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 5,
+      "min_blended": 0.077,
+      "p25_blended": 0.0941,
+      "median_blended": 0.1338,
+      "p75_blended": 0.1556,
+      "max_blended": 0.1675,
+      "max_min_ratio": 2.18,
+      "p75_p25_ratio": 1.65,
+      "quantization_mix": {
+        "bf16": 2,
+        "fp4": 1,
+        "int4": 1,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "int4",
+        "blended": 0.077
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-27b",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 4,
+      "min_blended": 1.2188,
+      "p25_blended": 1.3947,
+      "median_blended": 1.5873,
+      "p75_blended": 1.9143,
+      "max_blended": 3.0225,
+      "max_min_ratio": 2.48,
+      "p75_p25_ratio": 1.37,
+      "quantization_mix": {
+        "fp8": 5,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 5,
+          "min": 1.3388,
+          "p25": 1.5625,
+          "median": 1.612,
+          "p75": 2.015,
+          "max": 3.0225,
+          "p75_p25_ratio": 1.29
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Alibaba",
+        "quantization": "undisclosed",
+        "blended": 1.2188
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-35b-a3b",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 5,
+      "min_blended": 0.5787,
+      "p25_blended": 0.6673,
+      "median_blended": 0.7863,
+      "p75_blended": 0.9586,
+      "max_blended": 1.41,
+      "max_min_ratio": 2.44,
+      "p75_p25_ratio": 1.44,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 4,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "fp4",
+        "blended": 0.5787
+      }
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 4,
+      "min_blended": 1.8525,
+      "p25_blended": 2.0081,
+      "median_blended": 2.5938,
+      "p75_blended": 2.8437,
+      "max_blended": 3.5438,
+      "max_min_ratio": 1.91,
+      "p75_p25_ratio": 1.42,
+      "quantization_mix": {
+        "fp8": 4,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 1.89,
+          "p25": 2.2444,
+          "median": 2.5938,
+          "p75": 3.0047,
+          "max": 3.5438,
+          "p75_p25_ratio": 1.34
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Alibaba",
+        "quantization": "undisclosed",
+        "blended": 1.8525
+      }
+    },
+    {
+      "model_id": "xiaomi/mimo-v2.6-flash",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 6,
+      "min_blended": 0.2329,
+      "p25_blended": 0.2394,
+      "median_blended": 0.245,
+      "p75_blended": 0.245,
+      "max_blended": 0.6625,
+      "max_min_ratio": 2.84,
+      "p75_p25_ratio": 1.02,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 5
+      },
+      "precision_disclosure": {
+        "disclosed": 6,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 5,
+          "min": 0.2375,
+          "p25": 0.245,
+          "median": 0.245,
+          "p75": 0.245,
+          "max": 0.6625,
+          "p75_p25_ratio": 1.0
+        }
+      ],
+      "cheapest": {
+        "provider": "Darkbloom",
+        "quantization": "fp4",
+        "blended": 0.2329
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5.1",
+      "snapshot": "undated",
+      "endpoints": 6,
+      "providers": 6,
+      "min_blended": 2.4475,
+      "p25_blended": 2.4665,
+      "median_blended": 2.8105,
+      "p75_blended": 3.3762,
+      "max_blended": 3.65,
+      "max_min_ratio": 1.49,
+      "p75_p25_ratio": 1.37,
+      "quantization_mix": {
+        "fp8": 6
+      },
+      "precision_disclosure": {
+        "disclosed": 6,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 6,
+          "min": 2.4475,
+          "p25": 2.4665,
+          "median": 2.8105,
+          "p75": 3.3762,
+          "max": 3.65,
+          "p75_p25_ratio": 1.37
+        }
+      ],
+      "cheapest": {
+        "provider": "Chutes",
+        "quantization": "fp8",
+        "blended": 2.4475
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-r1-0528",
+      "snapshot": "dated",
+      "endpoints": 5,
+      "providers": 4,
+      "min_blended": 1.39,
+      "p25_blended": 1.7375,
+      "median_blended": 1.76,
+      "p75_blended": 1.8572,
+      "max_blended": 2.2188,
+      "max_min_ratio": 1.6,
+      "p75_p25_ratio": 1.07,
+      "quantization_mix": {
+        "fp4": 3,
+        "fp8": 1,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp4",
+        "blended": 1.39
+      }
+    },
+    {
+      "model_id": "google/gemma-3-27b-it",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 3,
+      "min_blended": 0.112,
+      "p25_blended": 0.14,
+      "median_blended": 0.21,
+      "p75_blended": 0.25,
+      "max_blended": 0.3575,
+      "max_min_ratio": 3.19,
+      "p75_p25_ratio": 1.79,
+      "quantization_mix": {
+        "fp8": 5
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 3,
+          "min": 0.112,
+          "p25": 0.126,
+          "median": 0.14,
+          "p75": 0.175,
+          "max": 0.21,
+          "p75_p25_ratio": 1.39
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.112
+      }
+    },
+    {
+      "model_id": "meta/muse-spark-open",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 5,
+      "min_blended": 3.5,
+      "p25_blended": 3.5,
+      "median_blended": 3.5,
+      "p75_blended": 3.5,
+      "max_blended": 3.5,
+      "max_min_ratio": 1.0,
+      "p75_p25_ratio": 1.0,
+      "quantization_mix": {
+        "fp4": 2,
+        "undisclosed": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 2,
+        "undisclosed": 3
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 3.5,
+          "p25": 3.5,
+          "median": 3.5,
+          "p75": 3.5,
+          "max": 3.5,
+          "p75_p25_ratio": 1.0
+        }
+      ],
+      "cheapest": {
+        "provider": "BaseTen",
+        "quantization": "fp4",
+        "blended": 3.5
+      }
+    },
+    {
+      "model_id": "mistralai/mistral-nemo",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 4,
+      "min_blended": 0.0215,
+      "p25_blended": 0.0238,
+      "median_blended": 0.0297,
+      "p75_blended": 0.03,
+      "max_blended": 0.03,
+      "max_min_ratio": 1.4,
+      "p75_p25_ratio": 1.26,
+      "quantization_mix": {
+        "fp8": 4,
+        "int4": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 5,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Io Net",
+        "quantization": "fp8",
+        "blended": 0.0215
+      }
+    },
+    {
+      "model_id": "reflection/beam-1.0-501b-a23b",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 5,
+      "min_blended": 0.8125,
+      "p25_blended": 0.825,
+      "median_blended": 1.0,
+      "p75_blended": 1.0,
+      "max_blended": 1.0,
+      "max_min_ratio": 1.23,
+      "p75_p25_ratio": 1.21,
+      "quantization_mix": {
+        "fp4": 2,
+        "nvfp4": 1,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 3,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "nvfp4",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Nebius",
+        "quantization": "fp4",
+        "blended": 0.8125
+      }
+    },
+    {
+      "model_id": "tencent/hy4-flash",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 4,
+      "min_blended": 0.1141,
+      "p25_blended": 0.1625,
+      "median_blended": 0.2283,
+      "p75_blended": 0.2283,
+      "max_blended": 0.2283,
+      "max_min_ratio": 2.0,
+      "p75_p25_ratio": 1.4,
+      "quantization_mix": {
+        "fp8": 3,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 3,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "1M+",
+          "tools": true,
+          "n": 3,
+          "min": 0.1625,
+          "p25": 0.1954,
+          "median": 0.2283,
+          "p75": 0.2283,
+          "max": 0.2283,
+          "p75_p25_ratio": 1.17
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "Fireworks",
+        "quantization": "undisclosed",
+        "blended": 0.1141
+      }
+    },
+    {
+      "model_id": "z-ai/glm-5",
+      "snapshot": "undated",
+      "endpoints": 5,
+      "providers": 5,
+      "min_blended": 1.59,
+      "p25_blended": 1.855,
+      "median_blended": 2.15,
+      "p75_blended": 2.65,
+      "max_blended": 2.65,
+      "max_min_ratio": 1.67,
+      "p75_p25_ratio": 1.43,
+      "quantization_mix": {
+        "fp8": 4,
+        "undisclosed": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 1
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 1.59,
+          "p25": 1.7888,
+          "median": 2.0025,
+          "p75": 2.275,
+          "max": 2.65,
+          "p75_p25_ratio": 1.27
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "StreamLake",
+        "quantization": "fp8",
+        "blended": 1.59
+      }
+    },
+    {
+      "model_id": "deepseek/deepseek-v3.2",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 4,
+      "min_blended": 0.35,
+      "p25_blended": 0.3763,
+      "median_blended": 0.5249,
+      "p75_blended": 0.7123,
+      "max_blended": 0.855,
+      "max_min_ratio": 2.44,
+      "p75_p25_ratio": 1.89,
+      "quantization_mix": {
+        "fp4": 1,
+        "fp8": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp4",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp4",
+        "blended": 0.35
+      }
+    },
+    {
+      "model_id": "google/gemma-3-12b-it",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.1,
+      "p25_blended": 0.1187,
+      "median_blended": 0.1562,
+      "p75_blended": 0.2469,
+      "max_blended": 0.425,
+      "max_min_ratio": 4.25,
+      "p75_p25_ratio": 2.08,
+      "quantization_mix": {
+        "bf16": 3,
+        "int4": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "bf16",
+        "blended": 0.1
+      }
+    },
+    {
+      "model_id": "google/gemma-3-4b-it",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.0475,
+      "p25_blended": 0.0644,
+      "median_blended": 0.0787,
+      "p75_blended": 0.0984,
+      "max_blended": 0.1312,
+      "max_min_ratio": 2.76,
+      "p75_p25_ratio": 1.53,
+      "quantization_mix": {
+        "bf16": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 4,
+          "min": 0.0475,
+          "p25": 0.0644,
+          "median": 0.0787,
+          "p75": 0.0984,
+          "max": 0.1312,
+          "p75_p25_ratio": 1.53
+        }
+      ],
+      "cheapest": {
+        "provider": "Parasail",
+        "quantization": "bf16",
+        "blended": 0.0475
+      }
+    },
+    {
+      "model_id": "meta-llama/llama-3.1-8b-instruct",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 4,
+      "min_blended": 0.035,
+      "p25_blended": 0.0631,
+      "median_blended": 0.1462,
+      "p75_blended": 0.22,
+      "max_blended": 0.22,
+      "max_min_ratio": 6.29,
+      "p75_p25_ratio": 3.49,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp8": 1,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 2,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.035
+      }
+    },
+    {
+      "model_id": "meta/muse-glimmer-30b",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 3,
+      "min_blended": 0.8875,
+      "p25_blended": 0.9531,
+      "median_blended": 1.0938,
+      "p75_blended": 1.2883,
+      "max_blended": 1.5156,
+      "max_min_ratio": 1.71,
+      "p75_p25_ratio": 1.35,
+      "quantization_mix": {
+        "bf16": 2,
+        "undisclosed": 2
+      },
+      "precision_disclosure": {
+        "disclosed": 2,
+        "undisclosed": 2
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "undisclosed",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "ModelRun",
+        "quantization": "bf16",
+        "blended": 0.8875
+      }
+    },
+    {
+      "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.135,
+      "p25_blended": 0.1603,
+      "median_blended": 0.2081,
+      "p75_blended": 0.2489,
+      "max_blended": 0.2531,
+      "max_min_ratio": 1.87,
+      "p75_p25_ratio": 1.55,
+      "quantization_mix": {
+        "bf16": 1,
+        "fp8": 3
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "bf16",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 3,
+          "min": 0.135,
+          "p25": 0.1519,
+          "median": 0.1687,
+          "p75": 0.2109,
+          "max": 0.2531,
+          "p75_p25_ratio": 1.39
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.135
+      }
+    },
+    {
+      "model_id": "qwen/qwen3-14b",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.168,
+      "p25_blended": 0.1995,
+      "median_blended": 0.2537,
+      "p75_blended": 0.3019,
+      "max_blended": 0.315,
+      "max_min_ratio": 1.88,
+      "p75_p25_ratio": 1.51,
+      "quantization_mix": {
+        "fp8": 3,
+        "int4": 1
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "int4",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.168
+      }
+    },
+    {
+      "model_id": "qwen/qwen3-235b-a22b-2507",
+      "snapshot": "dated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.348,
+      "p25_blended": 0.4133,
+      "median_blended": 0.535,
+      "p75_blended": 0.6394,
+      "max_blended": 0.6525,
+      "max_min_ratio": 1.88,
+      "p75_p25_ratio": 1.55,
+      "quantization_mix": {
+        "fp8": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 1,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 3,
+          "min": 0.348,
+          "p25": 0.3915,
+          "median": 0.435,
+          "p75": 0.5438,
+          "max": 0.6525,
+          "p75_p25_ratio": 1.39
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.348
+      }
+    },
+    {
+      "model_id": "qwen/qwen3-32b",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.184,
+      "p25_blended": 0.2185,
+      "median_blended": 0.2875,
+      "p75_blended": 0.3744,
+      "max_blended": 0.4625,
+      "max_min_ratio": 2.51,
+      "p75_p25_ratio": 1.71,
+      "quantization_mix": {
+        "fp8": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": false,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        },
+        {
+          "precision": "fp8",
+          "context_bucket": "32-128k",
+          "tools": true,
+          "n": 2,
+          "min": null,
+          "p25": null,
+          "median": null,
+          "p75": null,
+          "max": null,
+          "p75_p25_ratio": null
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.184
+      }
+    },
+    {
+      "model_id": "qwen/qwen3-next-80b-a3b-instruct",
+      "snapshot": "undated",
+      "endpoints": 4,
+      "providers": 2,
+      "min_blended": 0.678,
+      "p25_blended": 0.8051,
+      "median_blended": 0.8488,
+      "p75_blended": 0.9553,
+      "max_blended": 1.2712,
+      "max_min_ratio": 1.87,
+      "p75_p25_ratio": 1.19,
+      "quantization_mix": {
+        "fp8": 4
+      },
+      "precision_disclosure": {
+        "disclosed": 4,
+        "undisclosed": 0
+      },
+      "cells": [
+        {
+          "precision": "fp8",
+          "context_bucket": "128k+",
+          "tools": true,
+          "n": 4,
+          "min": 0.678,
+          "p25": 0.8051,
+          "median": 0.8488,
+          "p75": 0.9553,
+          "max": 1.2712,
+          "p75_p25_ratio": 1.19
+        }
+      ],
+      "cheapest": {
+        "provider": "DeepInfra",
+        "quantization": "fp8",
+        "blended": 0.678
+      }
+    }
+  ]
+}
